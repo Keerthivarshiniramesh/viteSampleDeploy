@@ -14,7 +14,7 @@ function App() {
           count
         }
       </p>
-      <h2></h2>
+      <h2 onClick={() => setCount(count + 1)}>Increase Count</h2>
     </div>
   )
 }
